@@ -1,0 +1,101 @@
+body {
+    font-family: Arial,sans-serif;
+    text-align: center;
+    background-color: #f4ebeb;
+    padding: 5vw;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #333;
+}
+
+.score-board {
+    font-size: 1.2rem;
+    margin: 20px 0;
+}
+
+.choices button {
+    font-size: 1.3rem;
+    padding: 15px 25px;
+    margin: 5px;
+    border: none;
+    border-radius: 12px;
+    background-color: #4a6cf7;
+    color: #f4ebeb;
+    cursor: pointer;
+    flex: 1;
+    max-width: 160px;
+}
+
+.choices button:hover {
+    background-color: #3a5ce5;
+}
+
+#result {
+    margin: 30px auto;
+    padding: 20px;
+    max-width: 400px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 12px;
+    background-color: #f4ebeb;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+button {
+    font-size: 1.3rem;
+    padding: 2vh 3vw;
+    margin: 5px;
+    border: none;
+    border-radius: 12px;
+    background-color: lightblue;
+    color: #333;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(130, 196, 218);
+}
+
+/* small screens - buttons stack vertically */
+.choices {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* screens wider than 500px have buttons side by side */
+@media (min-width: 500px) {
+    .choices {
+        flex-direction: row;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 499px) {
+    .choices button {
+        width: 80%;
+        max-width: 300px
+    }
+}
+
+/*print styles */
+@media (prefers-color-scheme: dark){
+    body {
+    font-family: Arial,sans-serif;
+    text-align: center;
+    background-color: #06070a;
+    padding: 5vw;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+        color: #f4ebeb;
+    }
+
+    .score-board {
+    color: #f4ebeb;
+    }   
+
+}
